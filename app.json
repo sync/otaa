@@ -1,6 +1,5 @@
 {
   "expo": {
-    "name": "otaa",
     "slug": "otaa",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -10,7 +9,9 @@
     "ios": {
       "supportsTablet": true,
       "icon": "./assets/expo.icon",
-      "bundleIdentifier": "com.sync.otaa"
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -20,8 +21,7 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false,
-      "package": "com.sync.otaa"
+      "predictiveBackGestureEnabled": false
     },
     "web": {
       "output": "static",
@@ -39,6 +39,18 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "af02f054-e50f-42a1-834c-1f0f41268502"
+      }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/af02f054-e50f-42a1-834c-1f0f41268502"
     }
   }
 }
