@@ -19,6 +19,9 @@
       "channel": "preview",
       "env": {
         "APP_VARIANT": "preview"
+      },
+      "ios": {
+        "buildArtifactPaths": ["**/*.dSYM.zip", "**/*.ipa"]
       }
     },
     "production": {
@@ -27,6 +30,9 @@
       "channel": "production",
       "env": {
         "APP_VARIANT": "production"
+      },
+      "ios": {
+        "buildArtifactPaths": ["**/*.dSYM.zip", "**/*.ipa"]
       }
     }
   },
